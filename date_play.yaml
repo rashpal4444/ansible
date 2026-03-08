@@ -1,0 +1,11 @@
+---
+- name: Dates playbook
+  hosts: server
+  tasks:
+    - name: show date
+      command: date
+    - name: show date again
+      command: date
+
+
+           
